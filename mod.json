@@ -1,0 +1,26 @@
+{
+  "Name": "Державний університет Житомирська політехніка 1 семестр",
+  "Author": "HAUNTED_doomSceletus & HackerSheka",
+  "Description": "Перший семестр Ей Ай 26-1 у People Playground. На карті «Житомирська політехніка» на вас чекають Прилипко та Черняк, кожен із двома образами. Перетворіть Прилипка на царя, поверніть Черняку зачіску з фото й зустріньте гробовозку №15. Мод також додає сирну тичку вагою в тонну та лазерну сферу.",
+  "ModVersion": "1.2.0",
+  "GameVersion": "1.27",
+  "ThumbnailPath": "Sprites/thumb.png",
+  "EntryPoint": "DUMod.ModEntry",
+  "Tags": [],
+  "Scripts": [
+    "Scripts/ModEntry.cs",
+    "Scripts/Peoples/SkinToggle.cs",
+    "Scripts/Peoples/Prilipko.cs",
+    "Scripts/Peoples/Immortality.cs",
+    "Scripts/Peoples/Chernyak.cs",
+    "Scripts/Peoples/ChernyakSkin.cs",
+    "Scripts/Vehicles/Grobovozka.cs",
+    "Scripts/Items/Tychka.cs",
+    "Scripts/Items/Petrosyan.cs",
+    "Scripts/Maps/MapDUScript.cs"
+  ],
+  "Active": true,
+  "UGCIdentity": null,
+  "CreatorUGCIdentity": null,
+  "AssemblyName": null
+}
