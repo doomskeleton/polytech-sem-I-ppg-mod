@@ -15,6 +15,9 @@ namespace DUMod
             Grobovozka.Register();
             Tychka.Register();
             LaserSphere.Register();
+            Integral.Register();
+            KknZhvv.Register();
+            NutTrailer.Register();
         }
     }
 }
